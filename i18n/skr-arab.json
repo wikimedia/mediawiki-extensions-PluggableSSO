@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"pluggablesso-desc": "PluggableAuth نال $REMOTE_USER وچ ویب سرور دی ݙتی SSO ورتیندا ہے",
+	"pluggablesso-no-session": "ورتن آلا ناں کائنی ملیا، سیشن کہیں طرح ناکام تھی ڳیا۔",
+	"pluggablesso-username-mismatch": "ورتن آلا ناں سیشن نال میل کائنی کھادا"
+}
